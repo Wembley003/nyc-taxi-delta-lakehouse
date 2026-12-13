@@ -1,0 +1,15 @@
+{
+  "bronze_rows": 5972150,
+  "silver_rows": 5771799,
+  "rows_removed_by_cleaning": 200351,
+  "silver_null_pickup_datetime": 0,
+  "silver_negative_total_amount": 0,
+  "silver_duplicate_row_hash": 0,
+  "silver_null_passenger_count_after_fill": 0,
+  "gold_revenue": 157516871.39999822,
+  "silver_total_amount": 157516871.4001925,
+  "gold_silver_revenue_diff": -0.0,
+  "passed": true,
+  "failures": [],
+  "generated_at": "2026-12-10T00:24:53.084109+00:00"
+}

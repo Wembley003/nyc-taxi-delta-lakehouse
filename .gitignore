@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+lakehouse/
+outputs/
+data/stream_in/
+*.tar.gz
+.terraform/
+.terraform.lock.hcl
+terraform.tfstate*
+tmpbuild/
